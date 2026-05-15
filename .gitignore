@@ -1,0 +1,23 @@
+# ReconX outputs — never commit scan results
+recon_*/
+*.log
+_tool_logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Wordlists & local config
+wordlists/
+config.local.yaml
+*.session
